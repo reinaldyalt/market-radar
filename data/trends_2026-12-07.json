@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-07",
+ "groups": {
+  "kids_printables": {
+   "US": {
+    "coloring book printable": {
+     "avg": 6.4,
+     "arah": "datar"
+    },
+    "coloring pages for kids": {
+     "avg": 78.7,
+     "arah": "datar"
+    },
+    "busy book printable": {
+     "avg": 0.0,
+     "arah": "datar"
+    }
+   },
+   "ID": {
+    "coloring book printable": {
+     "avg": 0.0,
+     "arah": "datar"
+    },
+    "coloring pages for kids": {
+     "avg": 5.8,
+     "arah": "turun"
+    },
+    "busy book printable": {
+     "avg": 0.0,
+     "arah": "datar"
+    }
+   }
+  },
+  "planners": {
+   "US": {
+    "printable planner": {
+     "avg": 55.6,
+     "arah": "turun"
+    },
+    "budget planner printable": {
+     "avg": 1.3,
+     "arah": "turun"
+    },
+    "daily planner pdf": {
+     "avg": 7.2,
+     "arah": "turun"
+    }
+   },
+   "ID": {
+    "printable planner": {
+     "avg": 4.2,
+     "arah": "naik"
+    },
+    "budget planner printable": {
+     "avg": 0.8,
+     "arah": "datar"
+    },
+    "daily planner pdf": {
+     "avg": 1.9,
+     "arah": "turun"
+    }
+   }
+  },
+  "islamic_kids": {
+   "US": {
+    "hijaiyah": {
+     "avg": 2.7,
+     "arah": "naik"
+    },
+    "arabic alphabet for kids": {
+     "avg": 2.7,
+     "arah": "turun"
+    },
+    "islamic coloring book": {
+     "avg": 0.1,
+     "arah": "naik"
+    }
+   },
+   "ID": {
+    "hijaiyah": {
+     "avg": 43.5,
+     "arah": "naik"
+    },
+    "arabic alphabet for kids": {
+     "avg": 0.0,
+     "arah": "turun"
+    },
+    "islamic coloring book": {
+     "avg": 0.0,
+     "arah": "datar"
+    }
+   }
+  }
+ }
+}
